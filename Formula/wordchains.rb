@@ -4,11 +4,11 @@ class Wordchains < Formula
   license "MIT"
 
   if OS.mac?
-    url "https://github.com/muchq/MoonBase/releases/download/wordchains-v0.1.4/wordchains-0.1.4-aarch64-apple-darwin.tar.gz"
-    sha256 "c849041971d911904b38cc804da78f41816412a1ff132d376e39192a9cfec778"
+    url "https://github.com/muchq/MoonBase/releases/download/wordchains-v0.1.6/wordchains-0.1.6-aarch64-apple-darwin.tar.gz"
+    sha256 "e474eeb0c218c1216992007cfb41eac3c51b295031f687a4aaba5c9175bffe6c"
   elsif OS.linux?
-    url "https://github.com/muchq/MoonBase/releases/download/wordchains-v0.1.4/wordchains-0.1.4-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "4fb096677c80d14430c41bf73ead4480a6c0aba416b21fdb48aeb84b0ab0251f"
+    url "https://github.com/muchq/MoonBase/releases/download/wordchains-v0.1.6/wordchains-0.1.6-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "4e48ed7b70ed4f07228623bc464ad390724f70cc18e070a5e697be99b667dcd9"
   end
 
   # For development: build from source instead of downloading a release
